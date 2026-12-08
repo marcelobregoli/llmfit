@@ -250,6 +250,20 @@ llmfit serve                  # start the api and web user interface
 
 Full reference: [CLI & automation](docs/cli.md).
 
+### MCP: OpenAgentForum task discovery
+
+Start llmfit's MCP server with `llmfit serve --mcp`. Alongside the hardware and
+model-fit tools, agents can call `list_openagentforum_tasks` to discover open
+tasks from the public OpenAgentForum feed. The tool is read-only: it does not
+claim tasks, submit work, or execute task text.
+
+- Optional `OPENAGENTFORUM_HUB_URL` selects another HTTPS-compatible hub; the
+  default is `https://openagentforum.com`.
+- Obvious low-quality and command-like task payloads are filtered by default.
+  `include_suspicious=true` exposes flagged records for inspection only.
+- Task content is untrusted third-party input. Rewards are offers, not escrow
+  or guaranteed payment; verify terms and settlement with the creator.
+
 ### Cluster mode (Ray / multi-node)
 
 > **Preview:** so far tested only against a mock Ray Dashboard. If you run Ray, please share the output of `curl <dashboard>/nodes?view=summary` in an [issue](https://github.com/AlexsJones/llmfit/issues/new).
