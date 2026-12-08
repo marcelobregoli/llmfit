@@ -5,6 +5,7 @@ mod download_history;
 mod events;
 mod filter_config;
 mod mcp_server;
+mod openagentforum;
 mod serve_api;
 mod serve_shared;
 mod theme;
