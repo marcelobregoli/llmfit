@@ -2703,6 +2703,7 @@ dependencies = [
  "tower",
  "unicode-segmentation",
  "unicode-width",
+ "ureq",
 ]
 
 [[package]]
