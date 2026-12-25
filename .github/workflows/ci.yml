@@ -9,6 +9,7 @@ on:
       # Listed separately: workflow path filters have no brace expansion.
       - 'Cargo.lock'
       - 'Cargo.toml'
+      - '.github/CI_ACTIVATED.md'
   pull_request:
     branches:
       - main    # Run in PRs targeting the "main" branch
